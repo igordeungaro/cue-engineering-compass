@@ -159,3 +159,12 @@ year = {2022}
 
 
 Feel free to open a PR if you think something is missing here. Always welcome feedback and suggestions. Just open an issue!
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/dair-ai/Prompt-Engineering-Guide
